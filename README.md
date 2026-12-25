@@ -1,6 +1,6 @@
 # Bahamian Political Party Affiliation Network
 
-An interactive network of Bahamian Political Parties and candidates from 1997-2026
+An interactive network of Bahamian political parties and candidates from 1997-2026
 
 This project uses Bahamian election data from 1997-2026 to create an interactive bipartite network. This is a bipartite network as its nodes are two separate entities: political parties and candidates. A link exists between two nodes types only if they were affiliated with a party while running for a constituency in an election from 1997-2026. 
 
