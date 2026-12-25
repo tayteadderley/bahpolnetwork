@@ -4,7 +4,7 @@ An interactive network of Bahamian political parties and candidates from 1997-20
 
 This project uses Bahamian election data from 1997-2026 to create an interactive bipartite network. This is a bipartite network as its nodes are two separate entities: political parties and candidates. A link exists between two nodes types only if they were affiliated with a party while running for a constituency in an election from 1997-2026. 
 
-While independents are not members of a political party, instead of excluding them I associated independents with a single "IND" node representing non-affiliation. Further, for those not familiar with Bahamian politics, the Coalition of Independents (COI) is a political party in its own right — I know — and is coded separately from independents. You can find all of the parties currently represented in the data from 1997-2026.
+While independents are not members of a political party, instead of excluding them I associated independents with a single "IND" node representing non-affiliation. Further, for those not familiar with Bahamian politics, the Coalition of Independents (COI) is a political party in its own right — I know — and is coded separately from independents. You can find all of the parties currently represented in the data from 1997-2026 below.
 
 ## Political Parties in the Network
 
