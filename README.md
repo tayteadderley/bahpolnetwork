@@ -30,6 +30,8 @@ While independents are not members of a political party, instead of excluding th
 
 ## Data Sources
 
-You might be wondering where are other parties such as the Bahamian Democratic Party (BDP), the United Bahamian Party (UBP) (if you look hard enough, you'll find them), the Social Democratic Party, and many others. Unfortunately, all of the data sources are from the internet and I could only find data as early as 1997. Of course, we have election results dating back earlier than that; however, to expand the timeframe requires disaggregated information about every candidate in every constituency which I currently do not have. Whenever I can get my hands on more data beyond this timeframe I will update the network. 
+You might be wondering where are other parties such as the Bahamian Democratic Party (BDP), the United Bahamian Party (UBP) (if you look hard enough, you'll find them), the Social Democratic Party, and many others. Unfortunately, all of the data sources are from the internet and I could only find data as early as 1997. Of course, we have election results dating back earlier than that; however, to expand the timeframe requires disaggregated information about every candidate in every constituency which I currently do not have. Whenever I can get my hands on more data beyond this timeframe I will update the network.
+
+## Interacting with the Repository 
 
 
