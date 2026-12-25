@@ -5,7 +5,7 @@ This project uses Bahamian election data from 1997-2026 to create an interactive
 
 While independents are not members of a political party, instead of excluding them I associated independents with a single "IND" node representing non-affiliation. Further, for those not familiar with Bahamian politics, the Coalition of Independents (COI) is a political party in its own right — I know — and is coded separately from independents. You can find all of the parties currently represented in the data from 1997-2026.
 
-## Political Parties in the Network
+### Political Parties in the Network
 
 | Code | Party Name | Elections Contested | Candidates |
 | ---- | ---------- | --------------------| ---------- |
@@ -28,6 +28,6 @@ While independents are not members of a political party, instead of excluding th
 | FTMMP | Faith that Moves Mountains Party | 2021 | 2 |
 | BWFM | Bahamian Way Forward Movement | 2021 | 2 |
 
-## Data Sources
+### Data Sources
 
 You might be wondering where are other parties such as the Bahamian Democratic Party (BDP), the United Bahamian Party (UBP) (if you look hard enough, you'll find them), the Social Democratic Party, and many others. Unfortunately, all of the data sources are from the internet and I could only find data as early as 1997. Of course, we have election results dating back earlier than that; however, to expand the timeframe requires disaggregated information about every candidate in every constituency.
