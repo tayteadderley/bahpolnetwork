@@ -1,6 +1,6 @@
 # Bahamian Political Party Affiliation Network
 
-An interactive network of Bahamian Political Party candidates from 1997-2026
+An interactive network of Bahamian Political Parties and candidates from 1997-2026
 
 This project uses Bahamian election data from 1997-2026 to create an interactive bipartite network. This is a bipartite network as its nodes are two separate entities: political parties and candidates. A link exists between two nodes types only if they were affiliated with a party while running for a constituency in an election from 1997-2026. 
 
@@ -41,6 +41,6 @@ I took two network science courses this semester (Fall 2026) and I'm a hammer lo
 
 You might be wondering where are other parties such as the Bahamian Democratic Party (BDP), the United Bahamian Party (UBP) (if you look hard enough, you'll find them), the Social Democratic Party, and many others. Unfortunately, all of the data sources are from the internet and I could only find data as early as 1997. Of course, we have election results dating back earlier than that; however, to expand the timeframe requires disaggregated information about every candidate in every constituency which I currently do not have. Whenever I can get my hands on more data beyond this timeframe I will update the network.
 
-I'm sure that everything here is not correct, I'm limited to online sources and other secondary information that provides some context. For instance, a common issue we ran into was that some records often listed certain candidates as "Independent" while they would consider themselves to be affiliated with a party. If you see any mistakes please email me at taytemadderley@gmail.com and I will fix it. 
+I'm sure that everything here is not correct, I'm limited to online sources and other secondary information that provides some context. For instance, a common issue I ran into was that some records often listed certain candidates as "Independent" while they would consider themselves to be affiliated with a party. If you see any mistakes please email me at taytemadderley@gmail.com and I will fix it. 
 
 
