@@ -1,7 +1,9 @@
 # Bahamian Political Party Affiliation Network
 An interactive network of Bahamian Political Party candidates from 1997-2026
 
-This project takes election data from 1997-2026 in The Bahamas and creates an interactive bipartite network between Bahamian political parties and their candidates. Bipartite networks contain two types of nodes and in this case those nodes are political parties and party candidates. A link exist between these two types of nodes only if they were ratified by their party to run for a constituency in an election
+This project uses Bahamian election data from 1997-2026 to create an interactive bipartite network. This is a bipartite network as its nodes are two separate entities: political parties and candidates. A link exists between two nodes types only if they were affiliated with a party while running for a constituency in an election from 1997-2026. 
+
+While independents are not members of a political party, instead of excluding them I associated independents with a single "IND" node representing non-affiliation. Further, for those not familiar with Bahamian politics, the Coalition of Independents (COI) is a political party in its own right — I know — and is coded separately from independents. You can find all of the parties currently represented in the data from 1997-2026.
 
 ## Political Parties in the Network
 
@@ -23,5 +25,9 @@ This project takes election data from 1997-2026 in The Bahamas and creates an in
 | SUR | Our Survivors Party (OSPP) | 1997, 2002 | 4 |
 | RGM | Righteous Government Movement | 2021 | 5 |
 | TPM | The People's Movement | 2017 | 5 |
-| FTMMP	 | Faith that Moves Mountains Party | 2021 | 2 |
+| FTMMP | Faith that Moves Mountains Party | 2021 | 2 |
 | BWFM | Bahamian Way Forward Movement | 2021 | 2 |
+
+## Data Sources
+
+You might be wondering where are other parties such as the Bahamian Democratic Party (BDP), the United Bahamian Party (UBP) (if you look hard enough, you'll find them), the Social Democratic Party, and many others. Unfortunately, all of the data sources are from the internet and I could only find data as early as 1997. Of course, we have election results dating back earlier than that; however, to expand the timeframe requires disaggregated information about every candidate in every constituency.
